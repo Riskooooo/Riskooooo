@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=160&color=gradient&text=Fabian%20(Risko)&fontSize=32&fontAlignY=45" />
+<img src="https://ryme.md/api/render/glass-github-stats?u=Riskooooo&bg=000000&fg=bf2239&accent=7c3aed&muted=f57575&dur=4" width="100%" alt="Glass GitHub">
 
 ### Full-Stack Developer building modern web platforms & Game on Steam
 
