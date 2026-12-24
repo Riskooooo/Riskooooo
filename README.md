@@ -8,7 +8,7 @@
     <img src="https://steam-cards-perso.vercel.app/api/game?image=https%3A%2F%2Fraw.githubusercontent.com%2FRiskooooo%2FRiskooooo%2Fmain%2Fsteam-cards%2FCapsule-JC-920x430.png&status=development" width="332" style="border:0; display:block;" alt="Fork This Shift - In Development" />
   </a>
   <a href="https://store.steampowered.com/app/xxxxxxx/CookTrain">
-    <img src="https://steam-cards-perso.vercel.app/api/game?image=https%3A%2F%2Fraw.githubusercontent.com%2FRiskooooo%2FRiskooooo%2Fmain%2Fsteam-cards%2FCapsule-JC-920x430.png&status=development" width="332" style="border:0; display:block;" alt="CookTrain - In Development" />
+    <img src="https://steam-cards-perso.vercel.app/api/game?image=https%3A%2F%2Fraw.githubusercontent.com%2FRiskooooo%2FRiskooooo%2Fmain%2Fsteam-cards%2FCT_920x430_capsule.png&status=development" width="332" style="border:0; display:block;" alt="CookTrain - In Development" />
   </a>
 </p>
 
