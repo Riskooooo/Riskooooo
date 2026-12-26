@@ -1,14 +1,14 @@
-<img src="https://ryme.md/api/render/glass-github-stats?u=Riskooooo&bg=000000&fg=bf2239&accent=7c3aed&muted=f57575&dur=4" width="100%" alt="Glass GitHub">
+<img src="https://ryme.md/api/render/glass-github-stats?u=Riskooooo&bg=000000&fg=bf2239&accent=7c3aed&muted=f57575&dur=4" width="100%" alt="Glass GitHub Stats for @Riskooooo">
 
-<p align="left">
+<p align="center">
   <a href="https://store.steampowered.com/app/2359390/Just_Climb">
-    <img src="https://steam-cards-perso.vercel.app/api/game?image=https%3A%2F%2Fraw.githubusercontent.com%2FRiskooooo%2FRiskooooo%2Fmain%2Fsteam-cards%2FCapsule-JC-920x430.png&status=available" width="279" style="border:0; display:block;" alt="Just Climb - Available on Steam" />
+    <img src="https://steam-cards-perso.vercel.app/api/game?image=https%3A%2F%2Fraw.githubusercontent.com%2FRiskooooo%2FRiskooooo%2Fmain%2Fsteam-cards%2FCapsule-JC-920x430.png&status=available" width="279" alt="Just Climb - Available on Steam" />
   </a>
   <a href="https://store.steampowered.com/app/xxxxxxx/Fork_This_Shift">
-    <img src="https://steam-cards-perso.vercel.app/api/game?image=https%3A%2F%2Fraw.githubusercontent.com%2FRiskooooo%2FRiskooooo%2Fmain%2Fsteam-cards%2FFTS_920x430_capsule.png&status=development" width="279" style="border:0; display:block;" alt="Fork This Shift - In Development" />
+    <img src="https://steam-cards-perso.vercel.app/api/game?image=https%3A%2F%2Fraw.githubusercontent.com%2FRiskooooo%2FRiskooooo%2Fmain%2Fsteam-cards%2FFTS_920x430_capsule.png&status=development" width="279" alt="Fork This Shift - In Development" />
   </a>
   <a href="https://store.steampowered.com/app/xxxxxxx/CookTrain">
-    <img src="https://steam-cards-perso.vercel.app/api/game?image=https%3A%2F%2Fraw.githubusercontent.com%2FRiskooooo%2FRiskooooo%2Fmain%2Fsteam-cards%2FCT_920x430_capsule.png&status=development" width="279" style="border:0; display:block;" alt="CookTrain - In Development" />
+    <img src="https://steam-cards-perso.vercel.app/api/game?image=https%3A%2F%2Fraw.githubusercontent.com%2FRiskooooo%2FRiskooooo%2Fmain%2Fsteam-cards%2FCT_920x430_capsule.png&status=development" width="279" alt="CookTrain - In Development" />
   </a>
 </p>
 
