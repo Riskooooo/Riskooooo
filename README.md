@@ -4,8 +4,8 @@
   <a href="https://store.steampowered.com/app/2359390/Just_Climb">
     <img src="https://steam-cards-perso.vercel.app/api/game?image=https%3A%2F%2Fraw.githubusercontent.com%2FRiskooooo%2FRiskooooo%2Fmain%2Fsteam-cards%2FCapsule-JC-920x430.png&status=available" width="279" alt="Just Climb - Available on Steam" />
   </a>
-  <a href="https://store.steampowered.com/app/xxxxxxx/Fork_This_Shift">
-    <img src="https://steam-cards-perso.vercel.app/api/game?image=https%3A%2F%2Fraw.githubusercontent.com%2FRiskooooo%2FRiskooooo%2Fmain%2Fsteam-cards%2FFTS_920x430_capsule.png&status=development" width="279" alt="Fork This Shift - In Development" />
+  <a href="https://store.steampowered.com/app/5511050/Fork_This_Shift/">
+    <img src="https://steam-cards-perso.vercel.app/api/game?image=https%3A%2F%2Fraw.githubusercontent.com%2FRiskooooo%2FRiskooooo%2Fmain%2Fsteam-cards%2FFTS_920x430_capsule.png&status=available" width="279" alt="Fork This Shift - Available on Steam" />
   </a>
   <a href="https://store.steampowered.com/app/xxxxxxx/CookTrain">
     <img src="https://steam-cards-perso.vercel.app/api/game?image=https%3A%2F%2Fraw.githubusercontent.com%2FRiskooooo%2FRiskooooo%2Fmain%2Fsteam-cards%2FCT_920x430_capsule.png&status=development" width="279" alt="CookTrain - In Development" />
